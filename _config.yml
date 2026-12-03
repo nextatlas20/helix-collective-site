@@ -1,0 +1,8 @@
+title: Helix Collective
+description: Open-source tools built by the Helix OSS Collective
+baseurl: ""
+url: "https://helix-collective.dev"
+markdown: kramdown
+collections:
+  projects:
+    output: false
