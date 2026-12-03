@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "slug": "beacon",
+    "title": "Beacon Telemetry SDK",
+    "status": "beta",
+    "license": "TBD",
+    "repourl": null
+  },
+  {
+    "slug": "driftwood",
+    "title": "Driftwood CLI",
+    "status": "stable",
+    "license": "MIT",
+    "repourl": "https://github.com/nextatlas20/helix-driftwood"
+  },
+  {
+    "slug": "ember",
+    "title": "Ember Notebook",
+    "status": "planning",
+    "license": "TBD",
+    "repourl": null
+  },
+  {
+    "slug": "fjord",
+    "title": "Fjord Scheduler",
+    "status": "stable",
+    "license": "GPL-3.0-only",
+    "repourl": null
+  },
+  {
+    "slug": "nimbus",
+    "title": "Nimbus Stream Processor",
+    "status": "stable",
+    "license": "Apache-2.0",
+    "repourl": "https://github.com/nextatlas20/helix-nimbus"
+  },
+  {
+    "slug": "quartz",
+    "title": "Quartz Metadata Store",
+    "status": "archived",
+    "license": "MIT",
+    "repourl": null
+  }
+]
